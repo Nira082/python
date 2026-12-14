@@ -9,3 +9,10 @@ def greet(name):
 greet("Nira")
 greet("Ram")
 greet("Sita")    
+
+#Function with return
+def add(a,b):
+    result = a+b
+    return result
+answer = add(10,20)
+print(answer)
