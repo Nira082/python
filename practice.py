@@ -1,3 +1,1 @@
-Hi everyone 
-We are on our day 8 of the process of becoming AI Engineer
-I am doing good till now
+1,2,5,7,8,9,3,6,25,75675,7,776,7,5,64,4,64,652,532,543,423,42,4,234,23,423,43,45,89.90,24,26,28,20,14,
