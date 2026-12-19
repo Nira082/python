@@ -17,3 +17,14 @@ p1.name = "Nisha"
 p1.age = 26
 print(p1.name)
 print(p1.age)
+
+#Set a defult value for the age parameter:
+#Code:
+class Person:
+    def __init__(self,name,age=18):
+        self.name = name 
+        self.age = age
+p1 = Person("Eilina")
+p2 = Person("Tina",24)
+print(p1.name,p1.age)
+print(p2.name,p2.age)
