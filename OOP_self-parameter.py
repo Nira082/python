@@ -21,4 +21,19 @@ class Car:
     def display_info(self):
         print(f"{self.year}{self.brand}{self.model}")
 car1 = Car("Toyota","Corolla",2020)
-car1.display_info            
+car1.display_info()            
+
+#Calling methods with self:
+#Call one method from another method using self:-
+#Code:-
+class Person:
+    def __init__(self,name):
+        self.name = name
+    def greet(self):
+        return "Hello," + self.name
+    def welcome(self):
+        message = self.greet()
+        print(message + "!Welcome to our website.")
+p1 = Person("Nira")
+p1.welcome()        
+
