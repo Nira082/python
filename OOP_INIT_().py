@@ -8,12 +8,12 @@ p1 = Person("Nira",24)
 print(p1.name)
 print(p1.age)        
 
-# class Person:
-#   def __init__(self, name, age):
-#     self.name = name
-#     self.age = age
-
-# p1 = Person("Emil", 36)
-
-# print(p1.name)
-# print(p1.age)
+#Create a class without __init__()?
+#Code:
+class Person:
+    pass
+p1 = Person()
+p1.name = "Nisha"
+p1.age = 26
+print(p1.name)
+print(p1.age)
