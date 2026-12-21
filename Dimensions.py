@@ -39,3 +39,13 @@ import numpy as np
 arr = np.array([1, 2, 3, 4], ndmin=5)
 print(arr)
 print('number of dimensions :', arr.ndim)
+
+
+#Exercises
+import numpy as np
+marks = np.array([75, 80, 65, 90, 85])
+print("Student Marks:", marks)
+print("Total:", np.sum(marks))
+print("Average:", np.mean(marks))
+print("Highest:", np.max(marks))
+print("Lowest:", np.min(marks))
