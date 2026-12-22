@@ -20,3 +20,13 @@ plt.xlabel("Months")
 plt.ylabel("Sales")
 plt.show()
 
+#Learn a pie chart
+#A pie chart shows how a total divided into parts
+#Code:
+import matplotlib.pyplot as plt
+Subjects = ["Python","Math","English","Science"]
+Hours = [5,3,2,4]
+plt.pie(Hours,labels=Subjects,autopct="%1.1f%%")
+plt.title("Study Time Distribution")
+plt.show()
+
